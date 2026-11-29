@@ -1,4 +1,4 @@
-# Abdeldjalil (Djalil) Sichaib
+# Abdeldjalil (عبد الجليل) Sichaib
 
 Technical lead in enterprise AI and agents, based in Dubai.
 16+ years across infrastructure, cloud, data and AI platforms. ex-Microsoft, co-founder and CTO of GoGain, founder of two cloud consultancies.
