@@ -13,6 +13,7 @@ Technical lead in enterprise AI and agents, based in Dubai.
 
 | Project | What it does |
 |---|---|
+| [cloudstead](https://github.com/absichai/cloudstead) | AI agents for Azure, AWS and Google Cloud: finds compute resources and configuration risks, with owner approval required for Azure changes |
 | [alif](https://github.com/absichai/alif) | AI-guided settling journeys, starting with Dubai |
 | [ProposalPilot](https://github.com/absichai/ProposalPilot) | Claude Code plugin that generates EU-compliant proposals and SOWs for freelancers and IT consultancies |
 
